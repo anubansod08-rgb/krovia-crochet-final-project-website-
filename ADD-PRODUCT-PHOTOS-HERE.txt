@@ -1,0 +1,1 @@
+Add owner-approved product photos here. Update image paths in script.js.

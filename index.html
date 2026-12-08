@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Handmade crochet bouquets, keychains, phone slings and wallets from Krovia Crochet, Aurangabad, Maharashtra."
+    />
+    <title>Krovia Crochet — Handmade with Love</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="brand" href="#home">Krovia <i>Crochet</i></a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a><a href="#shop">Shop</a
+          ><a href="#custom">Custom Orders</a><a href="#about">About</a
+          ><a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-inner wrap">
+          <div class="hero-copy">
+            <p class="eyebrow">HANDMADE IN AURANGABAD</p>
+            <h1>Krovia <em>Crochet</em></h1>
+            <p class="hero-text">
+              Delicate, hand-crocheted pieces made stitch by stitch — bouquets,
+              keychains, phone slings and wallets crafted with patience and
+              love.
+            </p>
+            <form class="hero-search" id="heroSearch">
+              <span>⌕</span
+              ><input
+                id="searchInput"
+                type="search"
+                placeholder="Search bouquets, keychains, phone slings…"
+                aria-label="Search products"
+              /><button type="submit" aria-label="Search">→</button>
+            </form>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#shop">Shop Now</a
+              ><a class="btn btn-outline" href="#custom">Custom Orders</a>
+            </div>
+            <div class="quick-actions">
+              <button
+                id="wishlistOpen"
+                aria-label="Open wishlist"
+                title="Wishlist"
+              >
+                ♡ <span id="wishCount">0</span></button
+              ><button id="cartOpen" aria-label="Open cart" title="Cart">
+                ▢ <span id="cartCount">0</span>
+              </button>
+            </div>
+          </div>
+          <div class="hero-art">
+            <div class="art-glow"></div>
+            <div class="art-card">
+              <img src="images/hero.jpg.png" alt="Krovia Crochet" class="hero-image">
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section wrap" id="shop">
+        <div class="section-heading">
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Shop by category</h2>
+          <p>
+            Explore our handmade pieces. To ask about any item, message us on
+            Instagram.
+          </p>
+        </div>
+        <div class="category-grid" id="categoryGrid">
+          <button class="category-card" data-category="Crochet Bouquets">
+            <div class="category-art rose-art">✿</div>
+            <span>Crochet Bouquets</span>
+          </button>
+          <button class="category-card" data-category="Keychains">
+            <div class="category-art lavender-art">♡</div>
+            <span>Keychains</span>
+          </button>
+          <button class="category-card" data-category="Phone Slings">
+            <div class="category-art cream-art">〰</div>
+            <span>Phone Slings</span>
+          </button>
+          <button class="category-card" data-category="Wallets">
+            <div class="category-art pink-art">❀</div>
+            <span>Wallets</span>
+          </button>
+        </div>
+        <div class="catalogue-tools">
+          <label class="search-box"
+            ><span>⌕</span
+            ><input
+              id="catalogueSearch"
+              type="search"
+              placeholder="Search for a handmade favourite…"
+          /></label>
+          <div class="filters" id="filters">
+            <button class="filter active" data-filter="All Products">
+              All Products</button
+            ><button class="filter" data-filter="Crochet Bouquets">
+              Bouquets</button
+            ><button class="filter" data-filter="Keychains">Keychains</button
+            ><button class="filter" data-filter="Phone Slings">
+              Phone Slings</button
+            ><button class="filter" data-filter="Wallets">Wallets</button>
+          </div>
+        </div>
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+        <div class="product-grid" id="productGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>
+          No pieces found. Try another search or browse all products.
+        </p>
+      </section>
+      <section class="section custom-section" id="custom">
+        <div class="wrap custom-grid">
+          <div class="custom-art">
+            <strong>♡</strong>
+            <img src="images/footer.jpg.png" alt="Handmade Crochet" class="footer-image">
+            
+         </div>
+          <div>
+          <p class="eyebrow">MADE JUST FOR YOU</p>
+            <h2>Custom orders</h2>
+            <p>
+              Have something special in mind? You can request a customised
+              crochet piece — share your idea, preferred colours and the
+              occasion, and we'll talk through what's possible together.
+            </p>
+            <ul class="custom-list">
+              <li>Choose your colours and style</li>
+              <li>Personalise a bouquet, keychain, sling or wallet</li>
+              <li>Perfect for gifts and special moments</li>
+            </ul>
+            <a
+              class="btn btn-primary"
+              href="https://www.instagram.com/krovia_crochet/"
+              target="_blank"
+              rel="noopener"
+              >◎ Request a custom piece</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section wrap about-section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">OUR STORY</p>
+          <h2>About Krovia Crochet</h2>
+          <p>
+            Krovia Crochet is a small handmade crochet business based in
+            Aurangabad, Maharashtra. Every piece is crocheted by hand — a slow,
+            thoughtful craft where each loop and stitch adds a little warmth to
+            the finished creation.
+          </p>
+          <p>
+            From everlasting flower bouquets to everyday accessories, our pieces
+            are made to be cherished and gifted.
+          </p>
+        </div>
+      </section>
+      <section class="section wrap contact-section" id="contact">
+        <div class="contact-card">
+          <p class="eyebrow">SAY HELLO</p>
+          <h2>Let's connect</h2>
+          <p>
+            For enquiries and custom orders, send us a message on Instagram.
+          </p>
+          <a
+            class="btn btn-primary"
+            href="https://www.instagram.com/krovia_crochet/"
+            target="_blank"
+            rel="noopener"
+            >◎ Message @krovia_crochet</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>
+        <span class="brand">Krovia <i>Crochet</i></span> · Handmade in
+        Aurangabad, Maharashtra
+      </p>
+      <small>© <span id="year"></span> Krovia Crochet</small
+    
+      />
+    </footer>
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <aside
+      class="drawer"
+      id="drawer"
+      aria-label="Shopping panel"
+      aria-hidden="true"
+    >
+      <div class="drawer-head">
+        <h2 id="drawerTitle">Your Cart</h2>
+        <button id="drawerClose" aria-label="Close">×</button>
+      </div>
+      <div id="drawerContent"></div>
+    </aside>
+    <div class="modal-backdrop" id="productModal">
+      <div class="product-modal">
+        <button class="modal-close" id="modalClose" aria-label="Close">
+          ×
+        </button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
